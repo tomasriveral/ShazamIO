@@ -1,4 +1,4 @@
-from dataclass_factory import Factory
+from adaptix import Factory
 
 from shazamio.factory import FactorySchemas
 from shazamio.schemas.artists import ArtistInfo

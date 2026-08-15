@@ -1,4 +1,4 @@
-from dataclass_factory import Schema
+from adaptix import Schema
 
 
 class FactorySchemas:

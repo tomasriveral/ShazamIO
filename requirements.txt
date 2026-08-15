@@ -7,7 +7,7 @@ anyio==4.6.2.post1
 async-timeout==4.0.3
 attrs==24.2.0
 chardet==5.2.0
-dataclass-factory==2.16
+adaptix==2.16
 exceptiongroup==1.2.2
 frozenlist==1.4.1
 idna==3.10

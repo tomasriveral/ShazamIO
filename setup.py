@@ -16,7 +16,7 @@ setuptools.setup(
         "pydub",
         "numpy",
         "aiofiles",
-        "dataclass-factory",
+        "adaptix",
         "shazamio_core",
     ],
     packages=setuptools.find_packages(),
